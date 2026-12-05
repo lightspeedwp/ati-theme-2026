@@ -12,8 +12,8 @@
 	"devDependencies": {
 		"@axe-core/playwright": "^4.13.0",
 		"@playwright/test": "^1.63.0",
-		"@wordpress/eslint-plugin": "^27.1.0",
-		"@wordpress/scripts": "^36.1.0",
+		"@wordpress/eslint-plugin": "^29.0.0",
+		"@wordpress/scripts": "^37.0.0",
 		"axe-core": "^4.14.0",
 		"globals": "^17.13.0",
 		"vitest": "^3.2.4"
